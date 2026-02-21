@@ -1,0 +1,16 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no functionality; backend is unused for this static frontend application.",
+  "feature_evidence.json": "Feature evidence report documenting three high-confidence features: displaying 5 stock tickers (CAT, GLD, XOM, MU, QQQ), applying a bold non-blue/purple design theme, and rendering static stock images from generated assets.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of frontend files describing the stock showcase app structure, components, styling system with OKLCH colors and custom fonts, and Tailwind configuration.",
+  "frontend/index.css": "Tailwind CSS configuration with custom CSS variables defining OKLCH color system for light and dark modes, including market-specific colors and design tokens for the stock showcase theme.",
+  "frontend/index.html": "HTML entry point with viewport meta tag, page title 'Top 5 Stock Picks', root div, and module script loading main.tsx.",
+  "frontend/src/App.tsx": "Main React component rendering a stock showcase with sticky header, hero section, and grid of 5 stock cards (CAT, GLD, XOM, MU, QQQ) with company details, images, and disclaimer footer.",
+  "frontend/src/components/StockCard.tsx": "Reusable stock card component displaying themed image, ticker symbol, company info, category badge, rank indicator, and action button with hover effects and animated shine overlay.",
+  "frontend/src/hooks/useActor.ts": "React hook managing ICP backend actor creation with authentication support, handling identity changes and invalidating dependent queries when actor updates.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context and hook for Internet Identity authentication, managing login state, identity persistence, and AuthClient lifecycle with configurable options.",
+  "frontend/src/hooks/useQueries.ts": "Intentionally empty file as no backend queries are needed; all data is static and defined in frontend components.",
+  "frontend/src/index.css": "Global CSS file that imports fonts (Inter, Sora), configures Tailwind, and defines CSS custom properties for light/dark themes including colors for UI elements, market indicators, and charts.",
+  "frontend/src/main.tsx": "Application entry point that renders the React app with QueryClient and InternetIdentityProvider wrappers.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the default theme with custom colors (using oklch), fonts (Inter, Sora), border radius variables, shadows, and animations for the stock showcase UI.",
+  "project_state.json": "Project metadata tracking the stock picks website (CAT, GLD, XOM, MU, QQQ) with themed images, existing features for ticker display and design theme, and pending feature requests."
+}

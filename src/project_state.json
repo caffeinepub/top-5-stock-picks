@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A website displaying the top 5 stock picks for the week of Feb 23 (CAT, GLD, XOM, MU, QQQ) with themed background images matching each ticker",
+  "architectural_notes": [
+    "Website displays 5 specific stocks: CAT, GLD, XOM, MU, QQQ",
+    "Each stock ticker has a themed background image"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Construction site with heavy machinery and CAT equipment (cat-construction.dim_800x600.png)\n- Gold bars and bullion on dark surface (gld-gold.dim_800x600.png)\n- Oil refinery or petroleum industrial facility (xom-oil.dim_800x600.png)\n- Computer memory chips and semiconductor wafers (mu-memory.dim_800x600.png)\n- Modern tech stack visualization with servers and digital interface (qqq-tech.dim_800x600.png)",
+  "existing_features": [
+    {
+      "id": "feature-display-a-flashy-visually-striking-showcase-of-5-stock-tickers-for-the-week-of-february-23-cat-gld-xom-mu-and-qqq",
+      "title": "Display a flashy, visually striking showcase of 5 stock tickers for the week of February 23: CAT, GLD, XOM, MU, and QQQ",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-visually-bold-design-theme-across-the-entire-website-that-complements-a-stock-market-showcase-using-distinctive-colors-typography-and-layout-patterns-that-are-neither-blue-nor-purple-unless-contextually-appropriate",
+      "title": "Apply a cohesive, visually bold design theme across the entire website that complements a stock market showcase, using distinctive colors, typography, and layout patterns that are neither blue nor purple unless contextually appropriate",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-generated-stock-ticker-images-as-static-assets-from-frontend-public-assets-generated-with-each-ticker-card-displaying-its-corresponding-themed-image",
+      "title": "Render all generated stock ticker images as static assets from frontend/public/assets/generated, with each ticker card displaying its corresponding themed image",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Display top 5 stock picks: CAT, GLD, XOM, MU, QQQ for week of Feb 23",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add themed background images for each stock ticker (e.g., construction site for CAT, tech stack for QQQ)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Top 5 Stock Picks",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

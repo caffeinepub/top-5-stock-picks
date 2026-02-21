@@ -1,0 +1,51 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-21T02:17:50.745Z",
+  "summary": "The diff implements a stock picks showcase website with all 5 requested tickers (CAT, GLD, XOM, MU, QQQ), themed images loaded from the correct path, and a flashy visual design using gold/green market colors with custom fonts and animations. All three requirements appear to be fully implemented.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity authentication and login functionality",
+      "reason": "The BuildRequest explicitly lists 'User authentication or personalization' as a non-goal, yet the diff includes useInternetIdentity hook, InternetIdentityProvider, and AuthClient integration",
+      "evidence": [
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/main.tsx"
+      ]
+    },
+    {
+      "description": "React Query integration with QueryClient and actor-based data fetching infrastructure",
+      "reason": "The BuildRequest specifies 'Real-time stock price fetching or API integration' as a non-goal and all data is static, yet the diff includes full React Query setup and actor query infrastructure",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    },
+    {
+      "description": "Interactive 'View Analysis' button on each stock card",
+      "reason": "No requirement requested interactive buttons or analysis views. The BuildRequest only asks for displaying the tickers with images, not providing analysis functionality",
+      "evidence": [
+        "frontend/src/components/StockCard.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.92,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/StockCard.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "frontend/src/App.tsx": "Main application component displaying a flashy stock picks showcase with header, hero section, grid of 5 stock cards (CAT, GLD, XOM, MU, QQQ), disclaimer, and footer with proper attribution.",
+  "frontend/src/components/StockCard.tsx": "Reusable stock card component with themed image, ticker symbol, company info, category badge, rank indicator, hover effects, and animated shine overlay.",
+  "frontend/src/index.css": "Global styles with custom OKLCH color system featuring market-specific colors (bull green, gold, bear red), Sora display font and Inter body font, gradient and fade-in animations.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with market color tokens (bull, bear, gold), custom font families (Sora display, Inter sans), enhanced border radius scale, glow shadows, and custom animations.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are needed for this static stock showcase application."
+}

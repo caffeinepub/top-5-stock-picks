@@ -1,0 +1,62 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-display-a-flashy-visually-striking-showcase-of-5-stock-tickers-for-the-week-of-february-23-cat-gld-xom-mu-and-qqq",
+      "featureTitle": "Display a flashy, visually striking showcase of 5 stock tickers for the week of February 23: CAT, GLD, XOM, MU, and QQQ",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/StockCard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-visually-bold-design-theme-across-the-entire-website-that-complements-a-stock-market-showcase-using-distinctive-colors-typography-and-layout-patterns-that-are-neither-blue-nor-purple-unless-contextually-appropriate",
+      "featureTitle": "Apply a cohesive, visually bold design theme across the entire website that complements a stock market showcase, using distinctive colors, typography, and layout patterns that are neither blue nor purple unless contextually appropriate",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-all-generated-stock-ticker-images-as-static-assets-from-frontend-public-assets-generated-with-each-ticker-card-displaying-its-corresponding-themed-image",
+      "featureTitle": "Render all generated stock ticker images as static assets from frontend/public/assets/generated, with each ticker card displaying its corresponding themed image",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/StockCard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

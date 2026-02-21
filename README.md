@@ -1,2 +1,3 @@
-# top-5-stock-picks
-Exported from Caffeine project: Top 5 Stock Picks
+## Top 5 Stock Picks
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

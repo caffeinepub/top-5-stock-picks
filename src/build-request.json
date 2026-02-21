@@ -1,0 +1,79 @@
+{
+  "kind": "build_request",
+  "title": "Create stock picks showcase website with themed images",
+  "projectName": "Top Stock Picks",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Display a flashy, visually striking showcase of 5 stock tickers for the week of February 23: CAT, GLD, XOM, MU, and QQQ",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website that shows a flashy display of the top 5 stock picks for the week of Feb 23. Include these stocks : CAT, GLD, XOM, MU, QQQ."
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 5 stock tickers (CAT, GLD, XOM, MU, QQQ) are displayed",
+        "The date 'Week of February 23' is shown prominently",
+        "The visual presentation is eye-catching and modern"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Apply a cohesive, visually bold design theme across the entire website that complements a stock market showcase, using distinctive colors, typography, and layout patterns that are neither blue nor purple unless contextually appropriate",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Please provide a background theme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A consistent visual theme is applied throughout the site",
+        "The theme enhances the 'flashy display' requirement",
+        "Typography, colors, and layout work together cohesively"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Render all generated stock ticker images as static assets from frontend/public/assets/generated, with each ticker card displaying its corresponding themed image",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Please provide a background theme and corresponding image with each ticket that matches the theme of the ticker"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each of the 5 stock tickers displays its themed image",
+        "Images are loaded from frontend/public/assets/generated",
+        "Images are visually integrated with the ticker cards"
+      ]
+    }
+  ],
+  "constraints": [],
+  "nonGoals": [
+    "Real-time stock price fetching or API integration",
+    "User authentication or personalization",
+    "Historical stock data or charts",
+    "Trading functionality or financial advice"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Construction site with heavy machinery and CAT equipment (cat-construction.dim_800x600.png)",
+      "Gold bars and bullion on dark surface (gld-gold.dim_800x600.png)",
+      "Oil refinery or petroleum industrial facility (xom-oil.dim_800x600.png)",
+      "Computer memory chips and semiconductor wafers (mu-memory.dim_800x600.png)",
+      "Modern tech stack visualization with servers and digital interface (qqq-tech.dim_800x600.png)"
+    ],
+    "edits": []
+  }
+}
